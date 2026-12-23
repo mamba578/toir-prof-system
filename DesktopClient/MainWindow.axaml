@@ -1,0 +1,26 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="1366" d:DesignHeight="768"
+        x:Class="DesktopClient.MainWindow"
+        Title="Авторизация в системе">
+    <Grid>
+        <StackPanel HorizontalAlignment="Center">
+            <TextBlock Text="Авторизация" FontSize="40" TextAlignment="Center" Margin="0,0,0,30"></TextBlock>
+
+            <Label Content="Email:" FontSize="25"/>
+            <TextBox x:Name="EmailTb" PlaceholderText="Введите email" MinWidth="300" />
+
+            <Label Content="Пароль:" FontSize="25"/>
+            <TextBox x:Name="PasswordTb" PlaceholderText="Введите пароль" PasswordChar="*" Classes="revealPasswordButton" />
+
+            <TextBlock x:Name="ErrorTb" Foreground="Red"  />
+            <Button x:Name="EnterBtn" Content="Войти" Click="EnterBtn_Click" />
+
+            <CheckBox x:Name="RememberMeCb" Content="Запомнить меня"/>
+
+            <Button x:Name="ForgotPasswordBtn" Content="Восстановить пароль" Click="ForgotPasswordBtn_Click" />
+        </StackPanel>
+    </Grid>
+</Window>
